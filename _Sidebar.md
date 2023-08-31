@@ -1,8 +1,0 @@
-- Creatures
-- Spells
-- Effects
-- Triggers
-- Conditions
-- Fights
-- Drafts
-- Constructed
